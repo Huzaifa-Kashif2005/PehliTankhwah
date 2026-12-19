@@ -1,0 +1,6 @@
+{
+  "name": "PehliTankhwah",
+  "rootNamespace": "PehliTankhwah",
+  "references": ["Unity.InputSystem", "UnityEngine.UI"],
+  "autoReferenced": true
+}
