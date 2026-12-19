@@ -1,0 +1,7 @@
+{
+  "name": "PehliTankhwah.Editor",
+  "rootNamespace": "PehliTankhwah.EditorTools",
+  "references": ["PehliTankhwah"],
+  "includePlatforms": ["Editor"],
+  "autoReferenced": true
+}
