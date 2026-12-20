@@ -1,0 +1,23 @@
+PEHLI TANKHWAH | Asset register
+Asset | Author | Source | Licence | Changes
+High Definition 3D template 17.2.5 | Unity Technologies | https://packages.unity.com/com.unity.template.hdrp-blank | Unity Companion License | Project base
+Bike_Player | Generated for Hamza in Meshy Pro | Meshy task 01a28e88-da2f-76d7-814c-9bc11baaa71e | Meshy paid plan, confirm asset visibility before release | Blender scale, wheel and mirror separation, HDRP mask conversion
+Bike_Robber | Generated for Hamza in Meshy Pro | Meshy task 01a28e88-c765-7162-a5c1-03eb6d799df8 | Meshy paid plan, confirm asset visibility before release | Blender scale, wheel and mirror separation, HDRP mask conversion
+Ownership reference https://help.meshy.ai/en/articles/10137554-what-is-the-ownership-of-the-generated-models
+Home and road blockouts | Project team | Unity built-in primitives | Unity project use
+Bilal | Tripo Studio for Hamza | Model 01a28ee5-86c2-7a2c-8862-9f36528057e9 | Pending plan/private verification | Rigged, normalized, staged
+Sana | Tripo Studio for Hamza | Model 01a28ee6-23a5-7a0f-b4f3-351b2c8f6b83 | Pending plan/private verification | Rigged, normalized, staged
+RobberCast | Tripo Studio for Hamza | Model 01a28ee7-97d0-73a5-ac1a-9b8588ab394f | Pending plan/private verification | Rigged, normalized, staged
+Boss | Tripo Studio for Hamza | Model 01a28ee9-6233-72b4-9674-c8b788d7cc68 | Pending plan/private verification | Rigged, normalized, staged
+Rickshaw | Tripo Studio for Hamza | Model 01a28eee-7580-7890-a660-0cff142353b1 | Pending plan/private verification | HDRP remap, collision and LOD
+Hatchback | Tripo Studio for Hamza | Model 01a28eee-8d1f-7eb6-83c7-5a80c63b7ca0 | Pending plan/private verification | HDRP remap, collision and LOD
+Minibus | Tripo Studio for Hamza | Model 01a28ef0-511f-776e-a059-790e42f91cea | Pending plan/private verification | HDRP remap, collision and LOD
+Tanker | Tripo Studio for Hamza | Model 01a28ef0-aa17-7856-a238-e4087801ac38 | Pending plan/private verification | HDRP remap, collision and LOD
+Tripo Studio https://www.tripo3d.ai/product-doc/studio/getting-started/pricing-credits
+Generated with Tripo AI. Before release verify paid private status or obtain appropriate rights and retain attribution.
+asphalt_02 | Poly Haven | https://polyhaven.com/a/asphalt_02 | CC0 | HDRP mask packing
+damaged_plaster | Poly Haven | https://polyhaven.com/a/damaged_plaster | CC0 | HDRP mask packing
+painted_metal_shutter | Poly Haven | https://polyhaven.com/a/painted_metal_shutter | CC0 | HDRP mask packing
+cracked_concrete_wall | Poly Haven | https://polyhaven.com/a/cracked_concrete_wall | CC0 | HDRP mask packing
+dirty_tiles | Poly Haven | https://polyhaven.com/a/dirty_tiles | CC0 | HDRP mask packing
+blue_plaster_weathered | Poly Haven | https://polyhaven.com/a/blue_plaster_weathered | CC0 | HDRP mask packing
