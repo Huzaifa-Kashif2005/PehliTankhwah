@@ -552,6 +552,7 @@ GameObject:
   m_Component:
   - component: {fileID: 2908469070853940781}
   - component: {fileID: 2724851453068882228}
+  - component: {fileID: 4361486396372925739}
   m_Layer: 0
   m_Name: Sana
   m_TagString: Untagged
@@ -591,6 +592,21 @@ MonoBehaviour:
   right: {fileID: 4685375032147377596}
   face: {fileID: 6273023994913878381}
   focus: {fileID: 0}
+--- !u!114 &4361486396372925739
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1913847209546312334}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 40e09ab8df04ccf4eaa84b14acf0c7d8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CastPerformance
+  face: {fileID: 6273023994913878381}
+  eye: {fileID: 592793242173140850}
+  actor: Sana
 --- !u!1 &1976860770282321378
 GameObject:
   m_ObjectHideFlags: 0
@@ -2622,7 +2638,7 @@ SkinnedMeshRenderer:
   m_Quality: 0
   m_UpdateWhenOffscreen: 0
   m_SkinnedMotionVectors: 1
-  m_Mesh: {fileID: 3201718876900108367, guid: 3be7edb9e2533f24cb8294b5ba8f6844, type: 3}
+  m_Mesh: {fileID: 3201718876900108367, guid: 24eb24a8cd077914cad3837dc5833a1e, type: 3}
   m_Bones:
   - {fileID: 3274102250136727868}
   - {fileID: 1823699520197886348}
@@ -2691,7 +2707,23 @@ SkinnedMeshRenderer:
   - {fileID: 8454396391012711984}
   - {fileID: 8892340653037652055}
   - {fileID: 8721778421632730501}
-  m_BlendShapeWeights: []
+  m_BlendShapeWeights:
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
   m_RootBone: {fileID: 3274102250136727868}
   m_AABB:
     m_Center: {x: 0.03491386, y: -0.032608747, z: 0.005898893}

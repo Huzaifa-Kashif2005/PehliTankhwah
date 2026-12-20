@@ -202,6 +202,7 @@ GameObject:
   m_Component:
   - component: {fileID: 676631794894026192}
   - component: {fileID: 3826783320323159388}
+  - component: {fileID: 1267362022717343304}
   m_Layer: 0
   m_Name: Boss
   m_TagString: Untagged
@@ -241,6 +242,21 @@ MonoBehaviour:
   right: {fileID: 4797286435071374198}
   face: {fileID: 5069542453701931318}
   focus: {fileID: 0}
+--- !u!114 &1267362022717343304
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1293426294525532263}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 40e09ab8df04ccf4eaa84b14acf0c7d8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CastPerformance
+  face: {fileID: 5069542453701931318}
+  eye: {fileID: 3746705933843009668}
+  actor: Boss
 --- !u!1 &1304258020502120224
 GameObject:
   m_ObjectHideFlags: 0
@@ -2398,7 +2414,7 @@ SkinnedMeshRenderer:
   m_Quality: 0
   m_UpdateWhenOffscreen: 0
   m_SkinnedMotionVectors: 1
-  m_Mesh: {fileID: 1486292459200361001, guid: b37e13226aeaae045a17514951ec2e1f, type: 3}
+  m_Mesh: {fileID: 1486292459200361001, guid: ccca66b3734bb8648b415dc8c6f20fa3, type: 3}
   m_Bones:
   - {fileID: 3702223623015997160}
   - {fileID: 7280248251569628832}
@@ -2467,7 +2483,23 @@ SkinnedMeshRenderer:
   - {fileID: 5827900668836716398}
   - {fileID: 2333708406722869603}
   - {fileID: 1236716714253894699}
-  m_BlendShapeWeights: []
+  m_BlendShapeWeights:
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
   m_RootBone: {fileID: 3702223623015997160}
   m_AABB:
     m_Center: {x: -0.00021536648, y: -0.025837451, z: 0.0020980835}

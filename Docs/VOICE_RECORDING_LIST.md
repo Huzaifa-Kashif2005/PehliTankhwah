@@ -1,10 +1,10 @@
 # Voice recording list
 
-19 recordings. Save each one with the exact file name, as `.wav` (or `.mp3`), in:
+The 19 silent placeholders preserve subtitle timing. Replace each WAV in place. Keep the Unity .meta files and avoid duplicate MP3s. See VoiceTakes.csv for delivery notes and target lengths. Save each one with the exact file name, as `.wav`, in:
 
-`C:\Dev\PehliTankhwah\Assets\Audio\Resources\Voice`
+`Assets\Audio\Resources\Voice`
 
-That is the only step. The game finds the file by its name, plays it, times the subtitle to it and turns the music down while it plays. Until a file exists, the game shows the subtitle only.
+Use mono 48 kHz 16-bit PCM WAV. Stop Play Mode before replacing files, wait for Unity to import, then play again. The game finds the file by its name, plays it, times the subtitle to it and turns the music down while it plays. Silent placeholders still duck the music. Dialogue-driven shots follow the new take length. Keep chase lines close to the target times because the bike keeps moving.
 
 **How to record:** phone close to the mouth, quiet room, blanket over your head. Say each line three times and keep the best one. Cut the silence at the start and end.
 
@@ -51,4 +51,5 @@ That is the only step. The game finds the file by its name, plays it, times the 
 
 | File name | Folder | What |
 |---|---|---|
-| `azaan.wav` | `C:\Dev\PehliTankhwah\Assets\Audio\Resources\SFX` | A real Fajr azaan, recorded far away (from a rooftop or window). Plays over the opening. Without it, the opening has only city sound. |
+| `azaan.wav` | `Assets\Audio\Resources\SFX` | A real Fajr azaan, recorded far away (from a rooftop or window). Plays over the opening. Without it, the opening has only city sound. |
+

@@ -870,6 +870,7 @@ GameObject:
   m_Component:
   - component: {fileID: 5700733875427209850}
   - component: {fileID: 7867436523194912591}
+  - component: {fileID: 4308890661289752196}
   m_Layer: 0
   m_Name: Bilal
   m_TagString: Untagged
@@ -909,6 +910,21 @@ MonoBehaviour:
   right: {fileID: 5721511127209429038}
   face: {fileID: 7024993018644608772}
   focus: {fileID: 0}
+--- !u!114 &4308890661289752196
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4232601234111843963}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 40e09ab8df04ccf4eaa84b14acf0c7d8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CastPerformance
+  face: {fileID: 7024993018644608772}
+  eye: {fileID: 4204496631834440061}
+  actor: Bilal
 --- !u!1 &4274719284187083793
 GameObject:
   m_ObjectHideFlags: 0
@@ -1790,7 +1806,7 @@ SkinnedMeshRenderer:
   m_Quality: 0
   m_UpdateWhenOffscreen: 0
   m_SkinnedMotionVectors: 1
-  m_Mesh: {fileID: -1761281020647520510, guid: 4f02db342f2b9fe4db70e1b9f139e940, type: 3}
+  m_Mesh: {fileID: -1761281020647520510, guid: 655525d7459b17749ac02b301b3725d0, type: 3}
   m_Bones:
   - {fileID: 41219216278465898}
   - {fileID: 3586123640023794078}
@@ -1859,7 +1875,23 @@ SkinnedMeshRenderer:
   - {fileID: 2147485080929336531}
   - {fileID: 3341900422887172417}
   - {fileID: 7070330938631491940}
-  m_BlendShapeWeights: []
+  m_BlendShapeWeights:
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
   m_RootBone: {fileID: 41219216278465898}
   m_AABB:
     m_Center: {x: 0.0000005736947, y: 0.00000014901161, z: 0.5}

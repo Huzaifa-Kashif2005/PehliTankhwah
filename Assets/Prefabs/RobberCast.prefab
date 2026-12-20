@@ -1386,7 +1386,7 @@ SkinnedMeshRenderer:
   m_Quality: 0
   m_UpdateWhenOffscreen: 0
   m_SkinnedMotionVectors: 1
-  m_Mesh: {fileID: -117340855200172161, guid: 91475fdb16538dc479c9aff29ba7d86b, type: 3}
+  m_Mesh: {fileID: -117340855200172161, guid: 2e375db63a7d1b246a97198b51f8fb37, type: 3}
   m_Bones:
   - {fileID: 4008662641253357329}
   - {fileID: 133515818503212893}
@@ -1455,7 +1455,23 @@ SkinnedMeshRenderer:
   - {fileID: 8832735208314372471}
   - {fileID: 4060091778927122483}
   - {fileID: 2817735192228196650}
-  m_BlendShapeWeights: []
+  m_BlendShapeWeights:
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
   m_RootBone: {fileID: 4008662641253357329}
   m_AABB:
     m_Center: {x: -0.022976913, y: -0.028835177, z: 0.0019476414}
@@ -1821,6 +1837,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1193437319550009357}
   - component: {fileID: 7280427485893842337}
+  - component: {fileID: 5794814471737869350}
   m_Layer: 0
   m_Name: RobberCast
   m_TagString: Untagged
@@ -1860,6 +1877,21 @@ MonoBehaviour:
   right: {fileID: 5565330772092941029}
   face: {fileID: 6364351050581885777}
   focus: {fileID: 0}
+--- !u!114 &5794814471737869350
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5622719844648880179}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 40e09ab8df04ccf4eaa84b14acf0c7d8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CastPerformance
+  face: {fileID: 6364351050581885777}
+  eye: {fileID: 7829503103092959230}
+  actor: Robber
 --- !u!1 &5739074640690027086
 GameObject:
   m_ObjectHideFlags: 0
